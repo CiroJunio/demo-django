@@ -4,11 +4,11 @@
 - **Curso:** Ciência da Computação — UFOP
 - **Disciplina:** BCC481 — Programação Web
 
-## Funcionalidades implementadas (Parte 3)
+## Funcionalidades implementadas (Parte 4)
 
-- Modelagem de relacionamento 1:N (`ForeignKey`) entre `Categoria` e `Mensagem`.
-- Gerenciamento de categorias e filtro lateral por categoria no painel `/admin/`.
-- Exibição dinâmica da categoria vinculada em cada mensagem na página inicial.
+- Modelagem de relacionamento muitos-para-muitos (`ManyToManyField`) entre `Mensagem` e `Tag`.
+- Registro de `Tag` no painel `/admin/` com filtro lateral e seleção dupla (`filter_horizontal`).
+- Exibição dinâmica das tags (`#tag`) vinculadas a cada mensagem na página inicial.
 
 ## Como executar
 
@@ -18,5 +18,5 @@ Acesse http://localhost:8000 (página inicial), http://localhost:8000/sobre/ ou 
 
 ## Sistema em execução
 
-![Tela inicial em execução](docs/parte3-home.png)
-![Painel administrativo em execução](docs/parte3-admin.png)
+![Listagem com Tags](docs/parte4-home.png)
+![Admin com Seleção de Tags](docs/parte4-admin.png)
